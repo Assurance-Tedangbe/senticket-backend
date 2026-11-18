@@ -68,11 +68,6 @@ public class Ticket implements Serializable {
    private User user;
 
    // ── Méthodes utilitaires
-   /** Retourne true si le ticket est en possession de l'étudiant */
-   public boolean isAvailableForUse() {
-      return status == TicketStatus.BOOKED;
-   }
-
    /** Marque le ticket comme utilisé */
    public void markAsUsed() {
       this.status = TicketStatus.USED;

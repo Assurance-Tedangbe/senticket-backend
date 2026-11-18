@@ -30,15 +30,3 @@ public class Role {
     @Column(length = 50, nullable = false, unique = true)
     String name;
 }
-
-   /* Genères l'association OneToMany entre Role et User en te basant sur
-       l'attribut "role" dans l'entité User. */
- /*  @OneToMany(mappedBy = "role", cascade = CascadeType.ALL)
-   @Builder.Default
-   private Set<User> users = new HashSet<>();*/
-
-    /*
-     * Set ne permet pas de doublons. Chaque User ne peut apparaître
-     * qu'une seule fois dans le Set.
-     * avec List, le même utilisateur peut être ajouté plusieurs fois.
-     */
